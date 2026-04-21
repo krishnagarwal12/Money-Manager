@@ -63,7 +63,7 @@ new/
 
 Install these first:
 
-- Java 17+ (you are on JDK 21, which is fine)
+- Java 17+ 
 - Maven
 - Node.js LTS + npm
 - MySQL Server
